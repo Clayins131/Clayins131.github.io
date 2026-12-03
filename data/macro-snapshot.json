@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T03:33:39.127Z",
+  "generatedAt": "2026-12-03T08:15:42.614Z",
   "sources": {
     "growth": {
-      "status": "ok",
+      "status": "cached",
       "fetchedAt": "2026-12-02T03:34:40.960Z",
       "url": "https://api.worldbank.org/v2/country/USA;EMU;GBR;JPN;CHN/indicator/NY.GDP.MKTP.KD.ZG?format=json&mrnev=2&per_page=100",
       "sourcePage": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG",
@@ -74,11 +74,13 @@
             "date": "2024"
           }
         }
-      }
+      },
+      "lastAttemptAt": "2026-12-03T08:15:42.614Z",
+      "lastError": "HTTP 502"
     },
     "inflation": {
       "status": "ok",
-      "fetchedAt": "2026-12-02T03:33:40.453Z",
+      "fetchedAt": "2026-12-03T08:15:43.806Z",
       "url": "https://stats.bis.org/api/v2/data/dataflow/BIS/WS_LONG_CPI/1.0/M.US+XM+GB+JP+CN.771?lastNObservations=2&format=csv",
       "sourcePage": "https://data.bis.org/topics/CPI",
       "label": "BIS · consumer prices",
@@ -154,7 +156,7 @@
     },
     "policy": {
       "status": "ok",
-      "fetchedAt": "2026-12-02T03:33:40.455Z",
+      "fetchedAt": "2026-12-03T08:15:43.945Z",
       "url": "https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBPOL/1.0/D.US+XM+GB+JP+CN?lastNObservations=2&format=csv",
       "sourcePage": "https://data.bis.org/topics/CBPOL",
       "label": "BIS · policy-rate series",
@@ -233,71 +235,71 @@
     },
     "ecb": {
       "status": "ok",
-      "fetchedAt": "2026-12-02T03:33:43.519Z",
+      "fetchedAt": "2026-12-03T08:15:48.581Z",
       "url": "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_6M+SR_1Y+SR_2Y+SR_5Y+SR_10Y+SR_20Y+SR_30Y?lastNObservations=10&format=csvdata",
       "sourcePage": "https://www.ecb.europa.eu/stats/financial_markets_and_interest_rates/euro_area_yield_curves/html/index.en.html",
       "label": "ECB · AAA sovereign zero curve",
       "data": {
         "market": "eu",
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "points": [
           {
             "tenor": 0.5,
-            "yield": 2.8617090209931133
+            "yield": 2.877503347794051
           },
           {
             "tenor": 1,
-            "yield": 3.005364694003531
+            "yield": 3.043590016638086
           },
           {
             "tenor": 2,
-            "yield": 3.070733867236984
+            "yield": 3.1209679253835576
           },
           {
             "tenor": 5,
-            "yield": 3.0959549414907994
+            "yield": 3.137447841794192
           },
           {
             "tenor": 10,
-            "yield": 3.3643710110879543
+            "yield": 3.402027308787777
           },
           {
             "tenor": 20,
-            "yield": 3.696394289518427
+            "yield": 3.732321362338363
           },
           {
             "tenor": 30,
-            "yield": 3.6977635270062126
+            "yield": 3.7277991710082574
           }
         ],
         "rawPoints": [
           {
             "tenor": 0.5,
-            "yield": 2.8215269241
+            "yield": 2.8368806592
           },
           {
             "tenor": 1,
-            "yield": 2.9610885293
+            "yield": 2.9981916761
           },
           {
             "tenor": 2,
-            "yield": 3.0245303121
+            "yield": 3.0732558997
           },
           {
             "tenor": 5,
-            "yield": 3.0489969944
+            "yield": 3.0892357727
           },
           {
             "tenor": 10,
-            "yield": 3.3090142346
+            "yield": 3.3454382362
           },
           {
             "tenor": 20,
-            "yield": 3.629715805
+            "yield": 3.6643562096
           },
           {
             "tenor": 30,
-            "yield": 3.6310362255
+            "yield": 3.6599966331
           }
         ],
         "provider": "ECB",
@@ -309,7 +311,7 @@
     },
     "fed": {
       "status": "ok",
-      "fetchedAt": "2026-12-02T03:33:40.058Z",
+      "fetchedAt": "2026-12-03T08:15:43.647Z",
       "url": "https://www.federalreserve.gov/data/yield-curve-tables/feds200628.csv",
       "sourcePage": "https://www.federalreserve.gov/data/nominal-yield-curve.htm",
       "label": "Federal Reserve · GSW research curve",
