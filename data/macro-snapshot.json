@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T15:21:26.061Z",
+  "generatedAt": "2026-12-07T20:12:49.560Z",
   "sources": {
     "growth": {
-      "status": "cached",
-      "fetchedAt": "2026-12-02T03:34:40.960Z",
+      "status": "ok",
+      "fetchedAt": "2026-12-07T20:12:50.076Z",
       "url": "https://api.worldbank.org/v2/country/USA;EMU;GBR;JPN;CHN/indicator/NY.GDP.MKTP.KD.ZG?format=json&mrnev=2&per_page=100",
       "sourcePage": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG",
       "label": "World Bank · real GDP growth",
@@ -74,13 +74,11 @@
             "date": "2024"
           }
         }
-      },
-      "lastAttemptAt": "2026-12-04T15:21:26.061Z",
-      "lastError": "This operation was aborted"
+      }
     },
     "inflation": {
       "status": "ok",
-      "fetchedAt": "2026-12-04T15:21:27.655Z",
+      "fetchedAt": "2026-12-07T20:12:51.299Z",
       "url": "https://stats.bis.org/api/v2/data/dataflow/BIS/WS_LONG_CPI/1.0/M.US+XM+GB+JP+CN.771?lastNObservations=2&format=csv",
       "sourcePage": "https://data.bis.org/topics/CPI",
       "label": "BIS · consumer prices",
@@ -156,7 +154,7 @@
     },
     "policy": {
       "status": "ok",
-      "fetchedAt": "2026-12-04T15:21:27.685Z",
+      "fetchedAt": "2026-12-07T20:12:51.299Z",
       "url": "https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBPOL/1.0/D.US+XM+GB+JP+CN?lastNObservations=2&format=csv",
       "sourcePage": "https://data.bis.org/topics/CBPOL",
       "label": "BIS · policy-rate series",
@@ -235,71 +233,71 @@
     },
     "ecb": {
       "status": "ok",
-      "fetchedAt": "2026-12-04T15:21:28.860Z",
+      "fetchedAt": "2026-12-07T20:12:57.740Z",
       "url": "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_6M+SR_1Y+SR_2Y+SR_5Y+SR_10Y+SR_20Y+SR_30Y?lastNObservations=10&format=csvdata",
       "sourcePage": "https://www.ecb.europa.eu/stats/financial_markets_and_interest_rates/euro_area_yield_curves/html/index.en.html",
       "label": "ECB · AAA sovereign zero curve",
       "data": {
         "market": "eu",
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "points": [
           {
             "tenor": 0.5,
-            "yield": 2.8781819620392093
+            "yield": 2.8709543918750278
           },
           {
             "tenor": 1,
-            "yield": 3.0231093401741957
+            "yield": 3.0018747259788725
           },
           {
             "tenor": 2,
-            "yield": 3.090955665512428
+            "yield": 3.0595209234069385
           },
           {
             "tenor": 5,
-            "yield": 3.10861989614011
+            "yield": 3.0719918075597854
           },
           {
             "tenor": 10,
-            "yield": 3.3642935871718525
+            "yield": 3.3188929199861583
           },
           {
             "tenor": 20,
-            "yield": 3.6923307438750643
+            "yield": 3.637629582685483
           },
           {
             "tenor": 30,
-            "yield": 3.698131849983742
+            "yield": 3.64374367750545
           }
         ],
         "rawPoints": [
           {
             "tenor": 0.5,
-            "yield": 2.8375402903
+            "yield": 2.8305146762
           },
           {
             "tenor": 1,
-            "yield": 2.9783139602
+            "yield": 2.9577003299
           },
           {
             "tenor": 2,
-            "yield": 3.0441477283
+            "yield": 3.013650838
           },
           {
             "tenor": 5,
-            "yield": 3.061280868
+            "yield": 3.0257507678
           },
           {
             "tenor": 10,
-            "yield": 3.3089393307
+            "yield": 3.2650067122
           },
           {
             "tenor": 20,
-            "yield": 3.625797033
+            "yield": 3.5730297799
           },
           {
             "tenor": 30,
-            "yield": 3.6313914138
+            "yield": 3.578929099
           }
         ],
         "provider": "ECB",
@@ -311,7 +309,7 @@
     },
     "fed": {
       "status": "ok",
-      "fetchedAt": "2026-12-04T15:21:27.516Z",
+      "fetchedAt": "2026-12-07T20:12:50.993Z",
       "url": "https://www.federalreserve.gov/data/yield-curve-tables/feds200628.csv",
       "sourcePage": "https://www.federalreserve.gov/data/nominal-yield-curve.htm",
       "label": "Federal Reserve · GSW research curve",
