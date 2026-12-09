@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T19:03:27.146Z",
+  "generatedAt": "2026-12-09T21:42:20.526Z",
   "sources": {
     "growth": {
       "status": "ok",
-      "fetchedAt": "2026-12-08T19:03:34.885Z",
+      "fetchedAt": "2026-12-09T21:42:21.556Z",
       "url": "https://api.worldbank.org/v2/country/USA;EMU;GBR;JPN;CHN/indicator/NY.GDP.MKTP.KD.ZG?format=json&mrnev=2&per_page=100",
       "sourcePage": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG",
       "label": "World Bank · real GDP growth",
@@ -78,7 +78,7 @@
     },
     "inflation": {
       "status": "ok",
-      "fetchedAt": "2026-12-08T19:03:28.520Z",
+      "fetchedAt": "2026-12-09T21:42:21.701Z",
       "url": "https://stats.bis.org/api/v2/data/dataflow/BIS/WS_LONG_CPI/1.0/M.US+XM+GB+JP+CN.771?lastNObservations=2&format=csv",
       "sourcePage": "https://data.bis.org/topics/CPI",
       "label": "BIS · consumer prices",
@@ -154,7 +154,7 @@
     },
     "policy": {
       "status": "ok",
-      "fetchedAt": "2026-12-08T19:03:28.524Z",
+      "fetchedAt": "2026-12-09T21:42:21.699Z",
       "url": "https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBPOL/1.0/D.US+XM+GB+JP+CN?lastNObservations=2&format=csv",
       "sourcePage": "https://data.bis.org/topics/CBPOL",
       "label": "BIS · policy-rate series",
@@ -232,72 +232,72 @@
       }
     },
     "ecb": {
-      "status": "cached",
-      "fetchedAt": "2026-12-07T20:12:57.740Z",
+      "status": "ok",
+      "fetchedAt": "2026-12-09T21:42:22.735Z",
       "url": "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_6M+SR_1Y+SR_2Y+SR_5Y+SR_10Y+SR_20Y+SR_30Y?lastNObservations=10&format=csvdata",
       "sourcePage": "https://www.ecb.europa.eu/stats/financial_markets_and_interest_rates/euro_area_yield_curves/html/index.en.html",
       "label": "ECB · AAA sovereign zero curve",
       "data": {
         "market": "eu",
-        "date": "2026-12-04",
+        "date": "2026-12-08",
         "points": [
           {
             "tenor": 0.5,
-            "yield": 2.8709543918750278
+            "yield": 2.8745505283644857
           },
           {
             "tenor": 1,
-            "yield": 3.0018747259788725
+            "yield": 2.994902122771139
           },
           {
             "tenor": 2,
-            "yield": 3.0595209234069385
+            "yield": 3.0316222037506844
           },
           {
             "tenor": 5,
-            "yield": 3.0719918075597854
+            "yield": 3.031824812544011
           },
           {
             "tenor": 10,
-            "yield": 3.3188929199861583
+            "yield": 3.2819105910564277
           },
           {
             "tenor": 20,
-            "yield": 3.637629582685483
+            "yield": 3.6006552942126553
           },
           {
             "tenor": 30,
-            "yield": 3.64374367750545
+            "yield": 3.611872707314017
           }
         ],
         "rawPoints": [
           {
             "tenor": 0.5,
-            "yield": 2.8305146762
+            "yield": 2.8340103895
           },
           {
             "tenor": 1,
-            "yield": 2.9577003299
+            "yield": 2.9509307063
           },
           {
             "tenor": 2,
-            "yield": 3.013650838
+            "yield": 2.986576681
           },
           {
             "tenor": 5,
-            "yield": 3.0257507678
+            "yield": 2.986773328
           },
           {
             "tenor": 10,
-            "yield": 3.2650067122
+            "yield": 3.2292059518
           },
           {
             "tenor": 20,
-            "yield": 3.5730297799
+            "yield": 3.5373469051
           },
           {
             "tenor": 30,
-            "yield": 3.578929099
+            "yield": 3.5481738693
           }
         ],
         "provider": "ECB",
@@ -305,86 +305,84 @@
         "method": "AAA euro-area government bonds; Svensson spot curve. Published continuously compounded zero rates converted to annual effective: 100 × expm1(z/100).",
         "source": "https://www.ecb.europa.eu/stats/financial_markets_and_interest_rates/euro_area_yield_curves/html/index.en.html",
         "frequency": "TARGET business days"
-      },
-      "lastAttemptAt": "2026-12-08T19:03:27.146Z",
-      "lastError": "HTTP 503"
+      }
     },
     "fed": {
       "status": "ok",
-      "fetchedAt": "2026-12-08T19:03:28.319Z",
+      "fetchedAt": "2026-12-09T21:42:21.529Z",
       "url": "https://www.federalreserve.gov/data/yield-curve-tables/feds200628.csv",
       "sourcePage": "https://www.federalreserve.gov/data/nominal-yield-curve.htm",
       "label": "Federal Reserve · GSW research curve",
       "data": {
         "market": "us",
-        "date": "2026-11-27",
+        "date": "2026-12-04",
         "points": [
           {
             "tenor": 0.5,
-            "yield": 4.727007008031909
+            "yield": 4.611594248395301
           },
           {
             "tenor": 1,
-            "yield": 4.725766501311688
+            "yield": 4.743571394989994
           },
           {
             "tenor": 2,
-            "yield": 4.7356111860557455
+            "yield": 4.864095790338766
           },
           {
             "tenor": 5,
-            "yield": 4.836100814258364
+            "yield": 4.903322297063873
           },
           {
             "tenor": 10,
-            "yield": 5.111026420225355
+            "yield": 5.128266042168631
           },
           {
             "tenor": 20,
-            "yield": 5.562393531835098
+            "yield": 5.6236374791114
           },
           {
             "tenor": 30,
-            "yield": 5.626066850711086
+            "yield": 5.581713217548749
           }
         ],
         "rawPoints": [
           {
             "tenor": 0.5,
-            "yield": 4.61868452164605
+            "yield": 4.508420317493222
           },
           {
             "tenor": 1,
-            "yield": 4.6175
+            "yield": 4.6345
           },
           {
             "tenor": 2,
-            "yield": 4.6269
+            "yield": 4.7495
           },
           {
             "tenor": 5,
-            "yield": 4.7228
+            "yield": 4.7869
           },
           {
             "tenor": 10,
-            "yield": 4.9847
+            "yield": 5.0011
           },
           {
             "tenor": 20,
-            "yield": 5.4132
+            "yield": 5.4712
           },
           {
             "tenor": 30,
-            "yield": 5.4735
+            "yield": 5.4315
           }
         ],
         "parameters": {
-          "BETA0": 0.00184066739950286,
-          "BETA1": 4.62245863031902,
-          "BETA2": -530.258147879655,
-          "BETA3": 541.43444115379,
-          "TAU1": 13.0225497553946,
-          "TAU2": 13.1923760082378
+          "BETA0": 2.24768985770033e-14,
+          "BETA1": 4.30533522088071,
+          "BETA2": 4.27507770165148,
+          "BETA3": 16.4133830258308,
+          "TAU1": 1.8780902942867,
+          "TAU2": 16.0074954771475
         },
         "provider": "Federal Reserve GSW",
         "kind": "research-model",
