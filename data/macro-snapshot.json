@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T21:42:20.526Z",
+  "generatedAt": "2026-12-10T23:32:11.505Z",
   "sources": {
     "growth": {
       "status": "ok",
-      "fetchedAt": "2026-12-09T21:42:21.556Z",
+      "fetchedAt": "2026-12-10T23:32:12.333Z",
       "url": "https://api.worldbank.org/v2/country/USA;EMU;GBR;JPN;CHN/indicator/NY.GDP.MKTP.KD.ZG?format=json&mrnev=2&per_page=100",
       "sourcePage": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG",
       "label": "World Bank · real GDP growth",
@@ -78,7 +78,7 @@
     },
     "inflation": {
       "status": "ok",
-      "fetchedAt": "2026-12-09T21:42:21.701Z",
+      "fetchedAt": "2026-12-10T23:32:15.053Z",
       "url": "https://stats.bis.org/api/v2/data/dataflow/BIS/WS_LONG_CPI/1.0/M.US+XM+GB+JP+CN.771?lastNObservations=2&format=csv",
       "sourcePage": "https://data.bis.org/topics/CPI",
       "label": "BIS · consumer prices",
@@ -154,7 +154,7 @@
     },
     "policy": {
       "status": "ok",
-      "fetchedAt": "2026-12-09T21:42:21.699Z",
+      "fetchedAt": "2026-12-10T23:32:15.051Z",
       "url": "https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBPOL/1.0/D.US+XM+GB+JP+CN?lastNObservations=2&format=csv",
       "sourcePage": "https://data.bis.org/topics/CBPOL",
       "label": "BIS · policy-rate series",
@@ -162,7 +162,7 @@
         "us": {
           "market": "us",
           "value": 3.875,
-          "date": "2026-11-30",
+          "date": "2026-12-08",
           "unit": "%",
           "frequency": "Daily",
           "definition": "From 19 Dec 1985 onwards: mid-point of the Federal Reserve target rate; from 1 Jul 1954 to 18 Dec 1985: US Fed Funds effective rate.",
@@ -170,13 +170,13 @@
           "sourceInstitution": "US Federal Reserve System",
           "previous": {
             "value": 3.875,
-            "date": "2026-11-26"
+            "date": "2026-12-07"
           }
         },
         "eu": {
           "market": "eu",
           "value": 2.5,
-          "date": "2026-12-01",
+          "date": "2026-12-08",
           "unit": "%",
           "frequency": "Daily",
           "definition": "From 18 Sep 2024 onwards: official central bank steering rate is the deposit facility rate, fixed rate; from 15 Oct 2008 to 17 Sep 2024: official central bank liquidity providing, main refinancing operations, fixed rate; from 28 Jun 2000 to 14 Oct 2008: official central bank liquidity providing, main refinancing operations, minimum bid rate; from 5 Jan 1999 to 27 Jun 2000: official central bank liquidity providing, main refinancing operations, fixed rate.",
@@ -184,13 +184,13 @@
           "sourceInstitution": "European Central Bank",
           "previous": {
             "value": 2.5,
-            "date": "2026-11-30"
+            "date": "2026-12-07"
           }
         },
         "uk": {
           "market": "uk",
           "value": 4,
-          "date": "2026-11-30",
+          "date": "2026-12-07",
           "unit": "%",
           "frequency": "Daily",
           "definition": "From 3 Aug 2006 onwards: official bank rate; from 6 May 1997 to 2 Aug 2006: repo rate; from 20 Aug 1981 to 5 May 1997: minimum Bank of England Band 1 dealing rate; from 16 Oct 1972 to 19 Aug 1981: minimum lending rate; from 1 Jan 1946 to 15 Oct 1972: bank rate.",
@@ -198,13 +198,13 @@
           "sourceInstitution": "Bank of England",
           "previous": {
             "value": 4,
-            "date": "2026-11-27"
+            "date": "2026-12-04"
           }
         },
         "jp": {
           "market": "jp",
           "value": 1.25,
-          "date": "2026-12-01",
+          "date": "2026-12-08",
           "unit": "%",
           "frequency": "Daily",
           "definition": "From 24 Sep 2026: the BOJ encourages the uncollateralized overnight call rate to remain at around 1.25 percent; From 17 Jun 2026 to 23 Sep 2026: the BOJ encourages the uncollateralized overnight call rate to remain at around 1.00 percent; From 22 Dec 2025 to 16 Jun 2026: the BOJ encourages the uncollateralized overnight call rate to remain at around 0.75 percent; From 27 Jan 2025 to 21 Dec 2025: the BOJ encourages the uncollateralized overnight call rate to remain at around 0.50 percent; From 1 Aug 2024 to 26 Jan 2025: the BOJ encouraged the UOCR to remain at around 0.25% ; From 21 Mar 2024 to 31 July: the BOJ encouraged the UOCR to remain at around 0 to 0.1 %; from 21 Sep 2016 to 20 Mar 2024: the BOJ set the guideline for market operations which specifies a short-term policy interest rate at minus 0.1% and a target level of 10-year JGB yields at around 0%. Short-term policy interest rate; from 4 Apr 2013 to 20 Sep 2016: no policy rate; from 5 Oct 2010 to 3 Apr 2013: the BOJ encouraged the UOCR to remain at around 0 to 0.1%; from 19 Dec 2008 to 4 Oct 2010: the BOJ encouraged the UOCR to remain at around 0. %; from 31 Oct 2008 to 18 Dec 2008: the BOJ encouraged the UOCR to remain at around 0.3%; before 30 Oct 2008, refer to https://data.bis.org/topics/CBPOL",
@@ -212,13 +212,13 @@
           "sourceInstitution": "Bank of Japan",
           "previous": {
             "value": 1.25,
-            "date": "2026-11-30"
+            "date": "2026-12-07"
           }
         },
         "cn": {
           "market": "cn",
           "value": 3,
-          "date": "2026-12-01",
+          "date": "2026-12-08",
           "unit": "%",
           "frequency": "Daily",
           "definition": "From 20 Aug 2019 onwards: Loan Prime Rate  (1 year): from 1 Jan 1996 till 19 Aug 2019: Official lending rate (1 year).",
@@ -226,78 +226,78 @@
           "sourceInstitution": "People's Bank of China",
           "previous": {
             "value": 3,
-            "date": "2026-11-30"
+            "date": "2026-12-07"
           }
         }
       }
     },
     "ecb": {
       "status": "ok",
-      "fetchedAt": "2026-12-09T21:42:22.735Z",
+      "fetchedAt": "2026-12-10T23:32:16.959Z",
       "url": "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_6M+SR_1Y+SR_2Y+SR_5Y+SR_10Y+SR_20Y+SR_30Y?lastNObservations=10&format=csvdata",
       "sourcePage": "https://www.ecb.europa.eu/stats/financial_markets_and_interest_rates/euro_area_yield_curves/html/index.en.html",
       "label": "ECB · AAA sovereign zero curve",
       "data": {
         "market": "eu",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "points": [
           {
             "tenor": 0.5,
-            "yield": 2.8745505283644857
+            "yield": 2.874180867334365
           },
           {
             "tenor": 1,
-            "yield": 2.994902122771139
+            "yield": 2.9845866832660337
           },
           {
             "tenor": 2,
-            "yield": 3.0316222037506844
+            "yield": 3.021110741218903
           },
           {
             "tenor": 5,
-            "yield": 3.031824812544011
+            "yield": 3.0276214533969172
           },
           {
             "tenor": 10,
-            "yield": 3.2819105910564277
+            "yield": 3.282939427055668
           },
           {
             "tenor": 20,
-            "yield": 3.6006552942126553
+            "yield": 3.6230637238920607
           },
           {
             "tenor": 30,
-            "yield": 3.611872707314017
+            "yield": 3.6525811786791302
           }
         ],
         "rawPoints": [
           {
             "tenor": 0.5,
-            "yield": 2.8340103895
+            "yield": 2.833651057
           },
           {
             "tenor": 1,
-            "yield": 2.9509307063
+            "yield": 2.9409147192
           },
           {
             "tenor": 2,
-            "yield": 2.986576681
+            "yield": 2.9763739893
           },
           {
             "tenor": 5,
-            "yield": 2.986773328
+            "yield": 2.9826935741
           },
           {
             "tenor": 10,
-            "yield": 3.2292059518
+            "yield": 3.2302020903
           },
           {
             "tenor": 20,
-            "yield": 3.5373469051
+            "yield": 3.5589741878
           },
           {
             "tenor": 30,
-            "yield": 3.5481738693
+            "yield": 3.5874555417
           }
         ],
         "provider": "ECB",
@@ -309,7 +309,7 @@
     },
     "fed": {
       "status": "ok",
-      "fetchedAt": "2026-12-09T21:42:21.529Z",
+      "fetchedAt": "2026-12-10T23:32:14.927Z",
       "url": "https://www.federalreserve.gov/data/yield-curve-tables/feds200628.csv",
       "sourcePage": "https://www.federalreserve.gov/data/nominal-yield-curve.htm",
       "label": "Federal Reserve · GSW research curve",
