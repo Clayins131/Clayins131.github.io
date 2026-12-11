@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T23:32:11.505Z",
+  "generatedAt": "2026-12-11T23:55:24.994Z",
   "sources": {
     "growth": {
       "status": "ok",
-      "fetchedAt": "2026-12-10T23:32:12.333Z",
+      "fetchedAt": "2026-12-11T23:55:34.171Z",
       "url": "https://api.worldbank.org/v2/country/USA;EMU;GBR;JPN;CHN/indicator/NY.GDP.MKTP.KD.ZG?format=json&mrnev=2&per_page=100",
       "sourcePage": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG",
       "label": "World Bank · real GDP growth",
@@ -78,7 +78,7 @@
     },
     "inflation": {
       "status": "ok",
-      "fetchedAt": "2026-12-10T23:32:15.053Z",
+      "fetchedAt": "2026-12-11T23:55:26.245Z",
       "url": "https://stats.bis.org/api/v2/data/dataflow/BIS/WS_LONG_CPI/1.0/M.US+XM+GB+JP+CN.771?lastNObservations=2&format=csv",
       "sourcePage": "https://data.bis.org/topics/CPI",
       "label": "BIS · consumer prices",
@@ -154,7 +154,7 @@
     },
     "policy": {
       "status": "ok",
-      "fetchedAt": "2026-12-10T23:32:15.051Z",
+      "fetchedAt": "2026-12-11T23:55:26.247Z",
       "url": "https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBPOL/1.0/D.US+XM+GB+JP+CN?lastNObservations=2&format=csv",
       "sourcePage": "https://data.bis.org/topics/CBPOL",
       "label": "BIS · policy-rate series",
@@ -233,71 +233,71 @@
     },
     "ecb": {
       "status": "ok",
-      "fetchedAt": "2026-12-10T23:32:16.959Z",
+      "fetchedAt": "2026-12-11T23:55:29.468Z",
       "url": "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_6M+SR_1Y+SR_2Y+SR_5Y+SR_10Y+SR_20Y+SR_30Y?lastNObservations=10&format=csvdata",
       "sourcePage": "https://www.ecb.europa.eu/stats/financial_markets_and_interest_rates/euro_area_yield_curves/html/index.en.html",
       "label": "ECB · AAA sovereign zero curve",
       "data": {
         "market": "eu",
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "points": [
           {
             "tenor": 0.5,
-            "yield": 2.874180867334365
+            "yield": 2.893300596363328
           },
           {
             "tenor": 1,
-            "yield": 2.9845866832660337
+            "yield": 2.9932568601214027
           },
           {
             "tenor": 2,
-            "yield": 3.021110741218903
+            "yield": 3.019234648271463
           },
           {
             "tenor": 5,
-            "yield": 3.0276214533969172
+            "yield": 3.010902027237343
           },
           {
             "tenor": 10,
-            "yield": 3.282939427055668
+            "yield": 3.2524397401054053
           },
           {
             "tenor": 20,
-            "yield": 3.6230637238920607
+            "yield": 3.591318718114371
           },
           {
             "tenor": 30,
-            "yield": 3.6525811786791302
+            "yield": 3.633162825290453
           }
         ],
         "rawPoints": [
           {
             "tenor": 0.5,
-            "yield": 2.833651057
+            "yield": 2.8522348769
           },
           {
             "tenor": 1,
-            "yield": 2.9409147192
+            "yield": 2.9493332721
           },
           {
             "tenor": 2,
-            "yield": 2.9763739893
+            "yield": 2.9745528965
           },
           {
             "tenor": 5,
-            "yield": 2.9826935741
+            "yield": 2.9664641565
           },
           {
             "tenor": 10,
-            "yield": 3.2302020903
+            "yield": 3.2006675018
           },
           {
             "tenor": 20,
-            "yield": 3.5589741878
+            "yield": 3.5283344169
           },
           {
             "tenor": 30,
-            "yield": 3.5874555417
+            "yield": 3.5687197106
           }
         ],
         "provider": "ECB",
@@ -309,7 +309,7 @@
     },
     "fed": {
       "status": "ok",
-      "fetchedAt": "2026-12-10T23:32:14.927Z",
+      "fetchedAt": "2026-12-11T23:55:26.218Z",
       "url": "https://www.federalreserve.gov/data/yield-curve-tables/feds200628.csv",
       "sourcePage": "https://www.federalreserve.gov/data/nominal-yield-curve.htm",
       "label": "Federal Reserve · GSW research curve",
