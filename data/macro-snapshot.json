@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T02:42:23.302Z",
+  "generatedAt": "2026-12-16T02:39:02.155Z",
   "sources": {
     "growth": {
       "status": "ok",
-      "fetchedAt": "2026-12-15T02:43:35.004Z",
+      "fetchedAt": "2026-12-16T02:39:02.403Z",
       "url": "https://api.worldbank.org/v2/country/USA;EMU;GBR;JPN;CHN/indicator/NY.GDP.MKTP.KD.ZG?format=json&mrnev=2&per_page=100",
       "sourcePage": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG",
       "label": "World Bank · real GDP growth",
@@ -78,7 +78,7 @@
     },
     "inflation": {
       "status": "ok",
-      "fetchedAt": "2026-12-15T02:42:24.195Z",
+      "fetchedAt": "2026-12-16T02:39:03.118Z",
       "url": "https://stats.bis.org/api/v2/data/dataflow/BIS/WS_LONG_CPI/1.0/M.US+XM+GB+JP+CN.771?lastNObservations=2&format=csv",
       "sourcePage": "https://data.bis.org/topics/CPI",
       "label": "BIS · consumer prices",
@@ -154,7 +154,7 @@
     },
     "policy": {
       "status": "ok",
-      "fetchedAt": "2026-12-15T02:42:24.212Z",
+      "fetchedAt": "2026-12-16T02:39:03.118Z",
       "url": "https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBPOL/1.0/D.US+XM+GB+JP+CN?lastNObservations=2&format=csv",
       "sourcePage": "https://data.bis.org/topics/CBPOL",
       "label": "BIS · policy-rate series",
@@ -233,71 +233,71 @@
     },
     "ecb": {
       "status": "ok",
-      "fetchedAt": "2026-12-15T02:42:25.991Z",
+      "fetchedAt": "2026-12-16T02:39:04.715Z",
       "url": "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_6M+SR_1Y+SR_2Y+SR_5Y+SR_10Y+SR_20Y+SR_30Y?lastNObservations=10&format=csvdata",
       "sourcePage": "https://www.ecb.europa.eu/stats/financial_markets_and_interest_rates/euro_area_yield_curves/html/index.en.html",
       "label": "ECB · AAA sovereign zero curve",
       "data": {
         "market": "eu",
-        "date": "2026-12-11",
+        "date": "2026-12-14",
         "points": [
           {
             "tenor": 0.5,
-            "yield": 2.8758395126878717
+            "yield": 2.8871567679063617
           },
           {
             "tenor": 1,
-            "yield": 2.9653437627950745
+            "yield": 2.9800152467149217
           },
           {
             "tenor": 2,
-            "yield": 2.9658162351859425
+            "yield": 2.982087606911374
           },
           {
             "tenor": 5,
-            "yield": 2.952032656969251
+            "yield": 2.956256530817422
           },
           {
             "tenor": 10,
-            "yield": 3.216715646819172
+            "yield": 3.2065565306477426
           },
           {
             "tenor": 20,
-            "yield": 3.578288265704594
+            "yield": 3.5578583811249986
           },
           {
             "tenor": 30,
-            "yield": 3.6347849605230396
+            "yield": 3.611745001304297
           }
         ],
         "rawPoints": [
           {
             "tenor": 0.5,
-            "yield": 2.8352633488
+            "yield": 2.8462636311
           },
           {
             "tenor": 1,
-            "yield": 2.9222277301
+            "yield": 2.9364756685
           },
           {
             "tenor": 2,
-            "yield": 2.9226865945
+            "yield": 2.9384880389
           },
           {
             "tenor": 5,
-            "yield": 2.9092991409
+            "yield": 2.9134018158
           },
           {
             "tenor": 10,
-            "yield": 3.1660627265
+            "yield": 3.1562197315
           },
           {
             "tenor": 20,
-            "yield": 3.5157549149
+            "yield": 3.49602887
           },
           {
             "tenor": 30,
-            "yield": 3.5702849649
+            "yield": 3.548050615
           }
         ],
         "provider": "ECB",
@@ -309,80 +309,80 @@
     },
     "fed": {
       "status": "ok",
-      "fetchedAt": "2026-12-15T02:42:24.974Z",
+      "fetchedAt": "2026-12-16T02:39:03.114Z",
       "url": "https://www.federalreserve.gov/data/yield-curve-tables/feds200628.csv",
       "sourcePage": "https://www.federalreserve.gov/data/nominal-yield-curve.htm",
       "label": "Federal Reserve · GSW research curve",
       "data": {
         "market": "us",
-        "date": "2026-12-04",
+        "date": "2026-12-11",
         "points": [
           {
             "tenor": 0.5,
-            "yield": 4.611594248395301
+            "yield": 4.779350174682771
           },
           {
             "tenor": 1,
-            "yield": 4.743571394989994
+            "yield": 4.769131944670618
           },
           {
             "tenor": 2,
-            "yield": 4.864095790338766
+            "yield": 4.761588838725675
           },
           {
             "tenor": 5,
-            "yield": 4.903322297063873
+            "yield": 4.816183847275434
           },
           {
             "tenor": 10,
-            "yield": 5.128266042168631
+            "yield": 5.039785297781983
           },
           {
             "tenor": 20,
-            "yield": 5.6236374791114
+            "yield": 5.475762373701954
           },
           {
             "tenor": 30,
-            "yield": 5.581713217548749
+            "yield": 5.590054502369348
           }
         ],
         "rawPoints": [
           {
             "tenor": 0.5,
-            "yield": 4.508420317493222
+            "yield": 4.668652616594409
           },
           {
             "tenor": 1,
-            "yield": 4.6345
+            "yield": 4.6589
           },
           {
             "tenor": 2,
-            "yield": 4.7495
+            "yield": 4.6517
           },
           {
             "tenor": 5,
-            "yield": 4.7869
+            "yield": 4.7038
           },
           {
             "tenor": 10,
-            "yield": 5.0011
+            "yield": 4.9169
           },
           {
             "tenor": 20,
-            "yield": 5.4712
+            "yield": 5.3311
           },
           {
             "tenor": 30,
-            "yield": 5.4315
+            "yield": 5.4394
           }
         ],
         "parameters": {
-          "BETA0": 2.24768985770033e-14,
-          "BETA1": 4.30533522088071,
-          "BETA2": 4.27507770165148,
-          "BETA3": 16.4133830258308,
-          "TAU1": 1.8780902942867,
-          "TAU2": 16.0074954771475
+          "BETA0": 0.00271490779447161,
+          "BETA1": 4.68026266095866,
+          "BETA2": -566.572267426386,
+          "BETA3": 577.476189401378,
+          "TAU1": 13.6772455356718,
+          "TAU2": 13.8484862423047
         },
         "provider": "Federal Reserve GSW",
         "kind": "research-model",
