@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T13:45:44.636Z",
+  "generatedAt": "2026-12-18T13:22:06.651Z",
   "sources": {
     "growth": {
-      "status": "cached",
-      "fetchedAt": "2026-12-16T17:34:58.954Z",
+      "status": "ok",
+      "fetchedAt": "2026-12-18T13:22:06.963Z",
       "url": "https://api.worldbank.org/v2/country/USA;EMU;GBR;JPN;CHN/indicator/NY.GDP.MKTP.KD.ZG?format=json&mrnev=2&per_page=100",
       "sourcePage": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG",
       "label": "World Bank · real GDP growth",
@@ -16,7 +16,7 @@
           "unit": "%",
           "frequency": "Annual",
           "definition": "Real GDP growth, annual percentage change.",
-          "publisherUpdated": "2026-11-11",
+          "publisherUpdated": "2026-12-16",
           "previous": {
             "value": 2.79318715363841,
             "date": "2024"
@@ -24,27 +24,27 @@
         },
         "eu": {
           "market": "eu",
-          "value": 1.4110724231835,
+          "value": 1.2284785040422,
           "date": "2025",
           "unit": "%",
           "frequency": "Annual",
           "definition": "Real GDP growth, annual percentage change.",
-          "publisherUpdated": "2026-11-11",
+          "publisherUpdated": "2026-12-16",
           "previous": {
-            "value": 0.938707263867116,
+            "value": 1.27795155840282,
             "date": "2024"
           }
         },
         "uk": {
           "market": "uk",
-          "value": 1.38844207858726,
+          "value": 1.31474048837619,
           "date": "2025",
           "unit": "%",
           "frequency": "Annual",
           "definition": "Real GDP growth, annual percentage change.",
-          "publisherUpdated": "2026-11-11",
+          "publisherUpdated": "2026-12-16",
           "previous": {
-            "value": 1.08027716858781,
+            "value": 1.04241607295292,
             "date": "2024"
           }
         },
@@ -55,7 +55,7 @@
           "unit": "%",
           "frequency": "Annual",
           "definition": "Real GDP growth, annual percentage change.",
-          "publisherUpdated": "2026-11-11",
+          "publisherUpdated": "2026-12-16",
           "previous": {
             "value": -0.240084236041696,
             "date": "2024"
@@ -63,24 +63,22 @@
         },
         "cn": {
           "market": "cn",
-          "value": 4.95994886240992,
+          "value": 4.95994886238805,
           "date": "2025",
           "unit": "%",
           "frequency": "Annual",
           "definition": "Real GDP growth, annual percentage change.",
-          "publisherUpdated": "2026-11-11",
+          "publisherUpdated": "2026-12-16",
           "previous": {
-            "value": 4.95830378788091,
+            "value": 4.95830378787745,
             "date": "2024"
           }
         }
-      },
-      "lastAttemptAt": "2026-12-17T13:45:44.636Z",
-      "lastError": "This operation was aborted"
+      }
     },
     "inflation": {
       "status": "ok",
-      "fetchedAt": "2026-12-17T13:45:45.773Z",
+      "fetchedAt": "2026-12-18T13:22:07.791Z",
       "url": "https://stats.bis.org/api/v2/data/dataflow/BIS/WS_LONG_CPI/1.0/M.US+XM+GB+JP+CN.771?lastNObservations=2&format=csv",
       "sourcePage": "https://data.bis.org/topics/CPI",
       "label": "BIS · consumer prices",
@@ -156,7 +154,7 @@
     },
     "policy": {
       "status": "ok",
-      "fetchedAt": "2026-12-17T13:45:45.775Z",
+      "fetchedAt": "2026-12-18T13:22:07.792Z",
       "url": "https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBPOL/1.0/D.US+XM+GB+JP+CN?lastNObservations=2&format=csv",
       "sourcePage": "https://data.bis.org/topics/CBPOL",
       "label": "BIS · policy-rate series",
@@ -235,71 +233,71 @@
     },
     "ecb": {
       "status": "ok",
-      "fetchedAt": "2026-12-17T13:46:31.006Z",
+      "fetchedAt": "2026-12-18T13:22:12.716Z",
       "url": "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_6M+SR_1Y+SR_2Y+SR_5Y+SR_10Y+SR_20Y+SR_30Y?lastNObservations=10&format=csvdata",
       "sourcePage": "https://www.ecb.europa.eu/stats/financial_markets_and_interest_rates/euro_area_yield_curves/html/index.en.html",
       "label": "ECB · AAA sovereign zero curve",
       "data": {
         "market": "eu",
-        "date": "2026-12-15",
+        "date": "2026-12-17",
         "points": [
           {
             "tenor": 0.5,
-            "yield": 2.908951943972892
+            "yield": 2.930326278800015
           },
           {
             "tenor": 1,
-            "yield": 2.9759770295759975
+            "yield": 3.0117377278931885
           },
           {
             "tenor": 2,
-            "yield": 2.9644888196627788
+            "yield": 3.0139659727262114
           },
           {
             "tenor": 5,
-            "yield": 2.949032469563939
+            "yield": 3.0020506911328986
           },
           {
             "tenor": 10,
-            "yield": 3.209274104355078
+            "yield": 3.2661293484075893
           },
           {
             "tenor": 20,
-            "yield": 3.5699699944604117
+            "yield": 3.624044184157302
           },
           {
             "tenor": 30,
-            "yield": 3.630598269838055
+            "yield": 3.6675022252298755
           }
         ],
         "rawPoints": [
           {
             "tenor": 0.5,
-            "yield": 2.8674449608
+            "yield": 2.8882129455
           },
           {
             "tenor": 1,
-            "yield": 2.9325542316
+            "yield": 2.9672754272
           },
           {
             "tenor": 2,
-            "yield": 2.9213974054
+            "yield": 2.9694385018
           },
           {
             "tenor": 5,
-            "yield": 2.906384938
+            "yield": 2.9578711666
           },
           {
             "tenor": 10,
-            "yield": 3.1588528374
+            "yield": 3.2139250102
           },
           {
             "tenor": 20,
-            "yield": 3.50772369
+            "yield": 3.5599203629
           },
           {
             "tenor": 30,
-            "yield": 3.5662450325
+            "yield": 3.6018497541
           }
         ],
         "provider": "ECB",
@@ -311,7 +309,7 @@
     },
     "fed": {
       "status": "ok",
-      "fetchedAt": "2026-12-17T13:45:45.613Z",
+      "fetchedAt": "2026-12-18T13:22:07.788Z",
       "url": "https://www.federalreserve.gov/data/yield-curve-tables/feds200628.csv",
       "sourcePage": "https://www.federalreserve.gov/data/nominal-yield-curve.htm",
       "label": "Federal Reserve · GSW research curve",
