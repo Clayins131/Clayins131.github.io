@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T14:20:40.184Z",
+  "generatedAt": "2026-12-24T14:21:32.019Z",
   "sources": {
     "growth": {
       "status": "ok",
-      "fetchedAt": "2026-12-23T14:20:40.494Z",
+      "fetchedAt": "2026-12-24T14:21:38.561Z",
       "url": "https://api.worldbank.org/v2/country/USA;EMU;GBR;JPN;CHN/indicator/NY.GDP.MKTP.KD.ZG?format=json&mrnev=2&per_page=100",
       "sourcePage": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG",
       "label": "World Bank · real GDP growth",
@@ -151,7 +151,7 @@
           }
         }
       },
-      "lastAttemptAt": "2026-12-23T14:20:40.184Z",
+      "lastAttemptAt": "2026-12-24T14:21:32.019Z",
       "lastError": "HTTP 503"
     },
     "policy": {
@@ -232,76 +232,76 @@
           }
         }
       },
-      "lastAttemptAt": "2026-12-23T14:20:40.184Z",
+      "lastAttemptAt": "2026-12-24T14:21:32.019Z",
       "lastError": "HTTP 503"
     },
     "ecb": {
       "status": "ok",
-      "fetchedAt": "2026-12-23T14:20:55.758Z",
+      "fetchedAt": "2026-12-24T14:22:01.371Z",
       "url": "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_6M+SR_1Y+SR_2Y+SR_5Y+SR_10Y+SR_20Y+SR_30Y?lastNObservations=10&format=csvdata",
       "sourcePage": "https://www.ecb.europa.eu/stats/financial_markets_and_interest_rates/euro_area_yield_curves/html/index.en.html",
       "label": "ECB · AAA sovereign zero curve",
       "data": {
         "market": "eu",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "points": [
           {
             "tenor": 0.5,
-            "yield": 2.9195220994532636
+            "yield": 2.933087439746467
           },
           {
             "tenor": 1,
-            "yield": 3.013425639005136
+            "yield": 3.037706323294645
           },
           {
             "tenor": 2,
-            "yield": 3.0457354096070364
+            "yield": 3.072934097252959
           },
           {
             "tenor": 5,
-            "yield": 3.0656491398320203
+            "yield": 3.0841305806075985
           },
           {
             "tenor": 10,
-            "yield": 3.334213725718028
+            "yield": 3.3502274675351336
           },
           {
             "tenor": 20,
-            "yield": 3.6938593616627236
+            "yield": 3.7094478512394016
           },
           {
             "tenor": 30,
-            "yield": 3.7330365147212405
+            "yield": 3.7466912122461187
           }
         ],
         "rawPoints": [
           {
             "tenor": 0.5,
-            "yield": 2.8777157997
+            "yield": 2.8908954629
           },
           {
             "tenor": 1,
-            "yield": 2.9689139757
+            "yield": 2.9924816059
           },
           {
             "tenor": 2,
-            "yield": 3.0002736791
+            "yield": 3.026664969
           },
           {
             "tenor": 5,
-            "yield": 3.0195969497
+            "yield": 3.0375270594
           },
           {
             "tenor": 10,
-            "yield": 3.2798342713
+            "yield": 3.2953301081
           },
           {
             "tenor": 20,
-            "yield": 3.6272712081
+            "yield": 3.6423032631
           },
           {
             "tenor": 30,
-            "yield": 3.6650456282
+            "yield": 3.6782080684
           }
         ],
         "provider": "ECB",
@@ -313,7 +313,7 @@
     },
     "fed": {
       "status": "ok",
-      "fetchedAt": "2026-12-23T14:20:41.252Z",
+      "fetchedAt": "2026-12-24T14:21:33.589Z",
       "url": "https://www.federalreserve.gov/data/yield-curve-tables/feds200628.csv",
       "sourcePage": "https://www.federalreserve.gov/data/nominal-yield-curve.htm",
       "label": "Federal Reserve · GSW research curve",
