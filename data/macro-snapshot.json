@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T14:21:32.019Z",
+  "generatedAt": "2026-12-25T14:17:43.810Z",
   "sources": {
     "growth": {
       "status": "ok",
-      "fetchedAt": "2026-12-24T14:21:38.561Z",
+      "fetchedAt": "2026-12-25T14:17:44.000Z",
       "url": "https://api.worldbank.org/v2/country/USA;EMU;GBR;JPN;CHN/indicator/NY.GDP.MKTP.KD.ZG?format=json&mrnev=2&per_page=100",
       "sourcePage": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG",
       "label": "World Bank · real GDP growth",
@@ -151,7 +151,7 @@
           }
         }
       },
-      "lastAttemptAt": "2026-12-24T14:21:32.019Z",
+      "lastAttemptAt": "2026-12-25T14:17:43.810Z",
       "lastError": "HTTP 503"
     },
     "policy": {
@@ -232,12 +232,12 @@
           }
         }
       },
-      "lastAttemptAt": "2026-12-24T14:21:32.019Z",
+      "lastAttemptAt": "2026-12-25T14:17:43.810Z",
       "lastError": "HTTP 503"
     },
     "ecb": {
       "status": "ok",
-      "fetchedAt": "2026-12-24T14:22:01.371Z",
+      "fetchedAt": "2026-12-25T14:18:05.857Z",
       "url": "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_6M+SR_1Y+SR_2Y+SR_5Y+SR_10Y+SR_20Y+SR_30Y?lastNObservations=10&format=csvdata",
       "sourcePage": "https://www.ecb.europa.eu/stats/financial_markets_and_interest_rates/euro_area_yield_curves/html/index.en.html",
       "label": "ECB · AAA sovereign zero curve",
@@ -313,7 +313,7 @@
     },
     "fed": {
       "status": "ok",
-      "fetchedAt": "2026-12-24T14:21:33.589Z",
+      "fetchedAt": "2026-12-25T14:17:44.497Z",
       "url": "https://www.federalreserve.gov/data/yield-curve-tables/feds200628.csv",
       "sourcePage": "https://www.federalreserve.gov/data/nominal-yield-curve.htm",
       "label": "Federal Reserve · GSW research curve",
