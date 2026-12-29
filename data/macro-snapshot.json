@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T17:15:02.700Z",
+  "generatedAt": "2026-12-29T15:26:53.718Z",
   "sources": {
     "growth": {
       "status": "ok",
-      "fetchedAt": "2026-12-28T17:15:03.906Z",
+      "fetchedAt": "2026-12-29T15:26:53.957Z",
       "url": "https://api.worldbank.org/v2/country/USA;EMU;GBR;JPN;CHN/indicator/NY.GDP.MKTP.KD.ZG?format=json&mrnev=2&per_page=100",
       "sourcePage": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG",
       "label": "World Bank · real GDP growth",
@@ -151,7 +151,7 @@
           }
         }
       },
-      "lastAttemptAt": "2026-12-28T17:15:02.700Z",
+      "lastAttemptAt": "2026-12-29T15:26:53.718Z",
       "lastError": "HTTP 503"
     },
     "policy": {
@@ -232,76 +232,76 @@
           }
         }
       },
-      "lastAttemptAt": "2026-12-28T17:15:02.700Z",
+      "lastAttemptAt": "2026-12-29T15:26:53.718Z",
       "lastError": "HTTP 503"
     },
     "ecb": {
-      "status": "cached",
-      "fetchedAt": "2026-12-25T14:18:05.857Z",
+      "status": "ok",
+      "fetchedAt": "2026-12-29T15:26:56.649Z",
       "url": "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_6M+SR_1Y+SR_2Y+SR_5Y+SR_10Y+SR_20Y+SR_30Y?lastNObservations=10&format=csvdata",
       "sourcePage": "https://www.ecb.europa.eu/stats/financial_markets_and_interest_rates/euro_area_yield_curves/html/index.en.html",
       "label": "ECB · AAA sovereign zero curve",
       "data": {
         "market": "eu",
-        "date": "2026-12-23",
+        "date": "2026-12-28",
         "points": [
           {
             "tenor": 0.5,
-            "yield": 2.933087439746467
+            "yield": 2.9452251560306935
           },
           {
             "tenor": 1,
-            "yield": 3.037706323294645
+            "yield": 3.021460745323002
           },
           {
             "tenor": 2,
-            "yield": 3.072934097252959
+            "yield": 3.050599962208332
           },
           {
             "tenor": 5,
-            "yield": 3.0841305806075985
+            "yield": 3.0886572821946014
           },
           {
             "tenor": 10,
-            "yield": 3.3502274675351336
+            "yield": 3.3647852007047674
           },
           {
             "tenor": 20,
-            "yield": 3.7094478512394016
+            "yield": 3.7264953901604185
           },
           {
             "tenor": 30,
-            "yield": 3.7466912122461187
+            "yield": 3.765043796151329
           }
         ],
         "rawPoints": [
           {
             "tenor": 0.5,
-            "yield": 2.8908954629
+            "yield": 2.9026866187
           },
           {
             "tenor": 1,
-            "yield": 2.9924816059
+            "yield": 2.9767137289
           },
           {
             "tenor": 2,
-            "yield": 3.026664969
+            "yield": 3.0049943381
           },
           {
             "tenor": 5,
-            "yield": 3.0375270594
+            "yield": 3.0419182321
           },
           {
             "tenor": 10,
-            "yield": 3.2953301081
+            "yield": 3.3094149421
           },
           {
             "tenor": 20,
-            "yield": 3.6423032631
+            "yield": 3.6587397
           },
           {
             "tenor": 30,
-            "yield": 3.6782080684
+            "yield": 3.6958963056
           }
         ],
         "provider": "ECB",
@@ -309,13 +309,11 @@
         "method": "AAA euro-area government bonds; Svensson spot curve. Published continuously compounded zero rates converted to annual effective: 100 × expm1(z/100).",
         "source": "https://www.ecb.europa.eu/stats/financial_markets_and_interest_rates/euro_area_yield_curves/html/index.en.html",
         "frequency": "TARGET business days"
-      },
-      "lastAttemptAt": "2026-12-28T17:15:02.700Z",
-      "lastError": "This operation was aborted"
+      }
     },
     "fed": {
       "status": "ok",
-      "fetchedAt": "2026-12-28T17:15:03.882Z",
+      "fetchedAt": "2026-12-29T15:26:54.662Z",
       "url": "https://www.federalreserve.gov/data/yield-curve-tables/feds200628.csv",
       "sourcePage": "https://www.federalreserve.gov/data/nominal-yield-curve.htm",
       "label": "Federal Reserve · GSW research curve",
